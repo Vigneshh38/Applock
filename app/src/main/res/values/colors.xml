@@ -1,0 +1,12 @@
+<resources>
+    <color name="brand">#3D5AFE</color>
+    <color name="brand_dark">#0031CA</color>
+    <color name="lock_bg">#0E1116</color>
+    <color name="lock_key">#1C222B</color>
+    <color name="lock_text">#FFFFFF</color>
+    <color name="lock_sub">#9AA4B2</color>
+    <color name="lock_error">#FF6B6B</color>
+    <color name="ok_green">#2E7D32</color>
+    <color name="warn_orange">#E65100</color>
+    <color name="ic_launcher_bg">#3D5AFE</color>
+</resources>

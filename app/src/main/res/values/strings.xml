@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AppLock</string>
+    <string name="accessibility_desc">AppLock uses this to see which app is opened, so it can show your lock screen right away. It also protects AppLock from being uninstalled or turned off. Nothing is collected or sent anywhere.</string>
+    <string name="admin_desc">Stops AppLock from being uninstalled without your lock.</string>
+</resources>
